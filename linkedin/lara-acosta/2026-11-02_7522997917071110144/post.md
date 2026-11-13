@@ -54,3 +54,7 @@ Instagram is seeing a completely different side to me.
 And I'm so glad you guys are loving it. 
 
 P.S. What is the 1 thing you'd like me to teach you when it comes to building a personal brand?
+
+## Re-check (2026-11-13, 4-month window)
+
+viral: 3,514 reactions, 1,126 comments, 2.1x median (1641 median reactions over 93 own posts, mid-Jul to Nov 2026); top 10% by reactions+comments.
