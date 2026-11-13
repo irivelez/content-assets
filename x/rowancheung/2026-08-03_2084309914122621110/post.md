@@ -21,4 +21,4 @@ Qing Li, an immunologist at Nippon Medical School in Tokyo, took 12 men on a 3-d
 - views: 1680824
 - capture_date: 2026-11-13
 - has_visual: true
-- notes: viral: 34.2k likes, 983.0x author median; older; flag: check image at screenshot time (no alt/card title)
+- notes: viral: 34.2k likes, 983.0x author median; older; image checked: no financial outcome

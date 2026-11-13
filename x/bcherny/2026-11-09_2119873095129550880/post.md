@@ -15,4 +15,4 @@ We wanted to do more for the people who’ve been with us the longest. So with F
 - views: 834217
 - capture_date: 2026-11-13
 - has_visual: true
-- notes: viral: 17.4k likes, 5.9x author median; flag: check image at screenshot time (no alt/card title)
+- notes: viral: 17.4k likes, 5.9x author median; image checked: no financial outcome
